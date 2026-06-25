@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dashboard e-Sawah</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Dashboard e-Sawah</h1>
+
+<form id="formData">
+<input type="date" id="tanggal" required>
+<input type="text" id="tanaman" placeholder="Jenis Tanaman" required>
+<input type="number" id="lahan" placeholder="Luas Lahan (m²)" required>
+<input type="text" id="pupuk" placeholder="Pemupukan">
+<input type="text" id="siram" placeholder="Penyiraman">
+<input type="text" id="hama" placeholder="Hama/Penyakit">
+<button type="submit">Simpan Data</button>
+</form>
+
+<h2>Riwayat Kegiatan</h2>
+<ul id="riwayat"></ul>
+
+<script src="script.js"></script>
+</body>
+</html>
